@@ -1,4 +1,4 @@
-# FistulaVision AI
+# Dailysis Guard AI
 AI-assisted ultrasound analysis for hemodialysis vascular access: an academic research prototype.
 
 > **Research and education only.** It does not diagnose, replace clinicians or recommend treatment.
