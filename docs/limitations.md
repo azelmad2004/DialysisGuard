@@ -1,0 +1,8 @@
+- Not a medical device; no diagnosis, stenosis assessment or treatment advice.
+- No trained AVF model and no clinical validation.
+- The baseline selects dark connected regions, which may be shadows or artefacts, and depends on the chosen seed and threshold.
+- Measurements are in pixels. No millimetre conversion. Resizing and smoothing affect outlines.
+- The inscribed-circle diameter is approximate and is not a clinical vessel diameter.
+- Image quality indicators have no validated pass or fail thresholds.
+- Burned-in patient identifiers are not detected. On a hosted deployment, uploads go to that server.
+- The synthetic phantom is far simpler than real ultrasound; good results on it say nothing about real scans.

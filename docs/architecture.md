@@ -1,0 +1,1 @@
+`app.py` routes to `ui/pages.py`. Processing lives in `src/` and has no Streamlit dependency. `models/unet.py` and PyTorch are imported only when training or when a checkpoint exists. Images stay in the Streamlit session; the app does not write them to disk.

@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+.streamlit/secrets.toml
+data/*
+!data/README.md
+*.dcm
+*.pt
+*.pth
+*.zip
